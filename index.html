@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Elsa Siti Mariyam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --pink-main: #ff6fa5;
+      --pink-light: #ffe4ec;
+    }
+  </style>
+</head>
+<body class="font-sans bg-pink-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-pink-400 text-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">Elsa Siti Mariyam</h1>
+      <nav class="space-x-4">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#skills" class="hover:underline">Keahlian</a>
+        <a href="#testimoni" class="hover:underline">Testimoni</a>
+        <a href="#contact" class="hover:underline">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="flex flex-col md:flex-row items-center justify-center text-center md:text-left p-8 md:p-16 bg-pink-100">
+    <div class="md:w-1/2 space-y-4">
+      <h2 class="text-4xl font-bold text-pink-600">Halo, Saya Elsa Siti Mariyam👋</h2>
+      <p class="text-lg">
+        Mahasiswa Teknik Informatika yang tertarik pada Data Science, teknologi, dan komunikasi publik.  
+      </p>
+      <a href="#contact" class="inline-block bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+        Hubungi Saya
+      </a>
+    </div>
+    <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+      <img src="Elsa Siti Mariyam.jpg" alt="Elsa Siti Mariyam" class="w-64 h-64 rounded-full shadow-lg object-cover border-4 border-pink-300" />
+    </div>
+  </section>
+
+  <!-- Section Keahlian -->
+  <section id="skills" class="py-16 container mx-auto text-center">
+    <h2 class="text-3xl font-bold text-pink-600 mb-10">Bidang Keahlian</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow-md p-6 rounded-lg hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">💻 Data Science</h3>
+        <p>Menganalisis data dan membuat visualisasi untuk mendapatkan wawasan berharga.</p>
+      </div>
+      <div class="bg-white shadow-md p-6 rounded-lg hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">⚙️ Pengembangan Web</h3>
+        <p>Membuat website responsif menggunakan HTML, CSS, JavaScript, dan framework modern.</p>
+      </div>
+      <div class="bg-white shadow-md p-6 rounded-lg hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">🎤 Komunikasi & Public Speaking</h3>
+        <p>Berpengalaman menjadi MC dan Host dalam acara kampus.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-pink-400 text-white text-center py-6">
+    <h3 class="text-lg font-semibold mb-2">Hubungi Saya</h3>
+    <p>Email: <a href="mailto:elsasmariyam@gmail.com" class="underline hover:text-pink-200">elsasmariyam@gmail.com</a></p>
+    <div class="mt-4 space-x-4">
+      <a href="https://instagram.com/" target="_blank" class="hover:text-pink-200 transition">Instagram</a>
+      <a href="https://facebook.com/" target="_blank" class="hover:text-pink-200 transition">Facebook</a>
+      <a href="https://tiktok.com/" target="_blank" class="hover:text-pink-200 transition">Tiktok</a>
+    </div>
+    <p class="mt-4 text-sm">&copy; 2025 Elsa Siti Mariyam</p>
+  </footer>
+
+</body>
+</html>
